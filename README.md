@@ -1,2 +1,2 @@
 # HybriDeSQL
-Text-to-SQL Technique source code
+HybriDeSQL source code will be fully released here upon official publication.
